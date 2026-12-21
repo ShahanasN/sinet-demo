@@ -1,0 +1,474 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2a5178;
+    padding: 15px;
+    height: 60px;
+    width: 100%;
+    position: fixed;
+}
+
+.navbar h1 {
+    font-family: Arial, sans-serif;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+    justify-content: center;
+    text-shadow: 2px 2px 5px rgba(103, 56, 56, 0.7)
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 20px;
+}
+
+.navbar .help,
+.navbar .whatsapp {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.navbar .help {
+    background-color: red;
+    text-shadow: 2px 2px 5px rgba(16, 16, 12, 0.7);
+    margin-right: 200px;
+}
+
+.navbar .help:hover {
+    background-color: darkred;
+}
+
+.navbar .whatsapp {
+    background-color: green;
+    text-shadow: 2px 2px 5px rgba(16, 16, 12, 0.7);
+    margin-right: 150px;
+}
+
+.navbar .whatsapp:hover {
+    background-color: darkgreen;
+}
+
+.heading {
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    padding: 100px 20px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.heading h1 {
+    font-family: Arial, sans-serif;
+    color: #174694ff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.heading h5 {
+    font-size: 30px;
+    font-weight: 400;
+    font-family: Arial;
+    font-size: calc(1.375rem+ 1.5vw);
+    padding: 10px;
+    line-height: 1.2;
+    color: #174694ff;
+}
+
+.course-img {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-content: center;
+    max-width: 100%;
+    vertical-align: middle;
+    margin-left: 200px;
+}
+
+.course-img img {
+    width: 250px;
+    height: auto;
+}
+
+.course-class {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    gap: 30px;
+    /* align-items: start; */
+    padding: 20px;
+    background-color: rgb(227, 231, 233);
+}
+
+.course-grid p {
+    font-size: 70px;
+    color: rgb(28, 27, 27);
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* gap: 30px; */
+    /* margin-top: 40px; */
+}
+
+.main-course {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    text-align: center;
+    width: 100%;
+}
+
+.course {
+    text-align: center;
+}
+
+.course h3 {
+    color: #004a99;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    /* font-weight: bold; */
+    margin-bottom: 10px;
+}
+
+/* .course h3 {
+    color: blue;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;    
+} */
+
+.course button {
+    background-color: #8b1e1e;
+    border-radius: 5px;
+    color: yellow;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 50px;
+    color: #0b3b75;
+    margin: 50px 0 30px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.class-schedule {
+    display: grid;
+    grid-column: 1/4;
+    grid-template-columns: repeat(2, 300px);
+    justify-content: center;
+    gap: 30px;
+    /* padding: 20px; */
+}
+
+.card {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    /* width: 250px; */
+}
+
+.card h2 {
+    background-color: #0b3b75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    font-size: 24px;
+}
+
+.card p {
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 20px;
+}
+
+.card p:last-child {
+    border-bottom: none;
+}
+
+.diploma-courses {
+    display: flex;
+    background-color: white;
+    margin-bottom: 2px;
+}
+
+.diplomas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.diploma-items {
+    text-align: center;
+    padding: 20px;
+}
+
+.diploma-items h2 {
+    color: #A30000;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.diploma-items p {
+    font-size: 20px;
+    color: #004a99;
+    align-items: center;
+}
+
+.diploma-items button {
+    background-color: #8b1e1e;
+    border-radius: 5px;
+    color: yellow;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.trending-courses {
+    background-color: white;
+    width: 100%;
+    display: flex;
+}
+
+.short-term-courses {
+    background-color: white;
+    width: 100%;
+    display: flex;
+}
+
+.course-functions {
+    display: flex;
+    background-color: #004a99;
+    border: 1px solid #0b3b75;
+    border-radius: 4px;
+    color: white;
+    width: 70%;
+    text-align: left;
+    padding: 15px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    margin-left: 200px;
+}
+
+.job-placement {
+    background-color: white;
+    display: flex;
+}
+
+.achivements {
+    display: flex;
+    background-color: gray;
+    width: 100%;
+    height: auto;
+}
+
+.certificates {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 20px;
+}
+
+.award-items {
+    margin-top: 40px;
+    width: 100%;
+}
+
+.award-items img {
+    margin-left: 100px;
+    height: 240px;
+    width: 240px;
+}
+
+.award-items p {
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 15px;
+    margin-left: 100px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.sinet {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: white;
+}
+
+.about-sinet {
+    width: 100%;
+    margin-top: 50px;
+    margin-left: 15px;
+}
+
+.about-sinet h1 {
+    display: flex;
+    color: #004a99;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+.about-sinet img{
+    display: flex;
+    margin-bottom: 10px;
+}
+.about-sinet h5{
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.about-sinet p{
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.smartphone{
+    /* margin: 0px; */
+    display: flex;
+    text-align: center;
+    font-weight: normal;
+}
+.sinet-img{
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin: 40px;
+}
+.sinet-advantages{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+.img{
+    display: flex;
+    justify-content: center;
+}
+.sinet-reasons{
+    margin: 20px auto;
+    width: 70%;
+    background-color: #fff;
+    border: 1px solid lightblue;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.tables{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.reason{
+
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    color: #0a42a3;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+.reason:nth-child(odd){
+    background-color: #c7e9f3;
+    color: #003c55;
+}
+.reason strong{
+    font-weight: bold;
+    color: #003c55;
+}
+.google{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.google-review img{
+    margin: 10px;
+}
+.google-review h4{
+    color: #004a99;
+    font-size: 40px;
+    font-weight: 100;
+    margin: 10px;
+    align-items: center;
+}
+.google-review strong{
+    color: #032b3c;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    background-color: #f0f0f5;
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+.contact-heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.contact-heading h3{
+    font-size: 40px;
+    color: black;
+    margin: 0;
+}
+.contact-place{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.perinthalmanna,
+.manjeri,
+.others{
+    padding: 20px;
+}
+.perinthalmanna img,
+.manjeri img,
+.others img{
+    width: 30px;
+    height: 30px;
+}
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.phone p{
+    margin: 0;
+}
+
+@media(max-width: 768px){
+    .contact-place{
+        grid-template-columns: 1fr;
+    }
+}
